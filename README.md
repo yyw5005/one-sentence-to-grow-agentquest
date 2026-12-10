@@ -1,0 +1,1 @@
+This repository is an entry to the make.fun "One Sentence to Grow AgentQuest" bounty; main.py writes the entry sentence to /output/entry.txt.
